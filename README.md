@@ -2,7 +2,8 @@
 
 Festus Kahunla, Luke Ricciardi, Lance Elson
 
-College of Engineering and Computing, Drexel University
+College of Engineering and Computing<br>
+Drexel University
 
 [Read the paper (PDF)](paper.pdf)
 
